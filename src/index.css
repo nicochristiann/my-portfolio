@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap");
+
+@layer utilities {
+  .content-p {
+    @apply px-5 md:px-20 lg:px-30 xl:px-40;
+  }
+
+  .purple-text {
+    @apply text-[#C075CF];
+  }
+}
+
+body {
+  background-color: black;
+  font-family: "Fira Code", monospace;
+  color: white;
+}
